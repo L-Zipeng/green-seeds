@@ -309,7 +309,7 @@ def render_index(updates, language):
 
 
 def render_home_news(updates, language):
-    featured = [update for update in updates if "cover" in update][:4]
+    featured = [update for update in updates if "cover" in update][:5]
     if not featured:
         return ""
 
@@ -324,10 +324,11 @@ def render_home_news(updates, language):
         image = render_image(cover, f"{media}/{slug}/{cover['file']}", language, False, "home-news-image")
         slides.append(f"""                <li class="home-news-slide">
                     <a class="home-news-story" href="./news/{slug}.html" aria-labelledby="{title_id}">
-                        {image}
+                        <span class="home-news-visual">{image}</span>
                         <span class="home-news-copy">
                             <span class="home-news-meta">{escape(text['topic'])} · <time datetime="{update['period']}">{escape(text['period_label'])}</time></span>
                             <span class="home-news-title" id="{title_id}">{escape(text['title'])}</span>
+                            <span class="home-news-summary">{escape(text['summary'])}</span>
                         </span>
                     </a>
                 </li>""")
