@@ -14,18 +14,19 @@
         <link rel="stylesheet" href="css/normalize.css">
         <link rel="stylesheet" href="css/main.min.css">
         <link rel="stylesheet" href="css/legacy-language.css">
+        <link rel="stylesheet" href="css/home-news.css">
     </head>
     <body>
         <header class="page-header localized-header">
           <div class="wrapper">
             <a href="./" class="logo" aria-label="绿色种子计划首页"></a>
             <nav class="header-nav" aria-label="主导航">
-                <a href="./research.html">大学生环保调研</a>
-                <a href="./course.html">环境网络课程</a>
-                <a href="./xfile.html">环境X档案</a>
-                <a href="./fresh-green.html">新绿奖</a>
-                <a href="./about.html">关于我们</a>
                 <a href="./news/">项目动态</a>
+                <a href="./fresh-green.html">新绿奖</a>
+                <a href="./research.html">环保调研</a>
+                <a href="./course.html">环境课程</a>
+                <a href="./xfile.html">环境 X 档案</a>
+                <a href="./about.html">关于我们</a>
             </nav>
             <a class="language-link" href="./en/" lang="en" hreflang="en" aria-label="English">EN</a>
           </div>
@@ -35,7 +36,59 @@
           <h1 data-sr="enter bottom ease-out 50px">每个人都是一颗<b>绿色的种子</b></h1>
           <div class="seed-img" data-sr="wait .3s enter bottom"></div>
         </section>
-        
+
+        <!-- Home news start -->
+        <section class="home-news" data-home-news aria-labelledby="home-news-title">
+            <div class="home-news-bar">
+                <h2 id="home-news-title">项目动态</h2>
+                <a class="home-news-all" href="./news/">查看全部动态</a>
+            </div>
+            <ol class="home-news-slides" id="home-news-slides" data-home-news-slides role="list" aria-label="项目报道" tabindex="0">
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/fresh-green-award-2026.html" aria-labelledby="home-news-fresh-green-award-2026">
+                        <img class="home-news-image" src="./news/media/fresh-green-award-2026/jia-tian-fieldwork.webp" alt="田佳蹲在林地里查看手机，脚边放着一台红外相机。" width="1305" height="1740" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">新绿奖 · <time datetime="2026">2026 年度</time></span>
+                            <span class="home-news-title" id="home-news-fresh-green-award-2026">遇见 2026 年度新绿奖的三位获奖人</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/bangkok-study-visit-2025.html" aria-labelledby="home-news-bangkok-study-visit-2025">
+                        <img class="home-news-image" src="./news/media/bangkok-study-visit-2025/iucn-arrival.webp" alt="四位访学团成员站在绿植环绕的世界自然保护联盟亚洲区域办公室标牌前。" width="1760" height="1320" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">访学回顾 · <time datetime="2025-08">2025 年 8 月</time></span>
+                            <span class="home-news-title" id="home-news-bangkok-study-visit-2025">2025 新绿曼谷访学｜走进亚太国际组织</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/bangkok-study-visit-2024.html" aria-labelledby="home-news-bangkok-study-visit-2024">
+                        <img class="home-news-image" src="./news/media/bangkok-study-visit-2024/sei-cover.webp" alt="新绿访学团和斯德哥尔摩环境研究所亚洲中心的同事站在研究所标志前。" width="1760" height="1415" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">访学回顾 · <time datetime="2024-08-12">2024 年 8 月 12–16 日</time></span>
+                            <span class="home-news-title" id="home-news-bangkok-study-visit-2024">2024 绿色种子曼谷行｜从屋顶农场到国际组织</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/fresh-green-award-launch-2021.html" aria-labelledby="home-news-fresh-green-award-launch-2021">
+                        <img class="home-news-image" src="./news/media/fresh-green-award-launch-2021/huangpu-river-forum.webp" alt="黄浦江论坛会场内，参会者面向前方屏幕就座。" width="419" height="279" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">新绿奖 · <time datetime="2021-06-11">2021 年 6 月 11 日</time></span>
+                            <span class="home-news-title" id="home-news-fresh-green-award-launch-2021">新绿奖在第二届黄浦江节现场发布</span>
+                        </span>
+                    </a>
+                </li>
+            </ol>
+            <div class="home-news-controls" hidden>
+                <button type="button" data-home-news-previous aria-controls="home-news-slides" aria-label="上一条动态">‹</button>
+                <button type="button" data-home-news-toggle aria-controls="home-news-slides" data-pause-label="暂停轮播" data-play-label="播放轮播">暂停轮播</button>
+                <button type="button" data-home-news-next aria-controls="home-news-slides" aria-label="下一条动态">›</button>
+            </div>
+        </section>
+        <!-- Home news end -->
+
         <div class="desc-wrap">
             <section class="desc">
                 <h3 data-sr="wait .1s enter bottom">新绿奖</h3>
@@ -91,6 +144,7 @@
         <script src="js/vendor/jquery-1.11.2.min.js"></script>
         <script src="js/vendor/scrollReveal.min.js"></script>
         <script src="js/main.js"></script>
+        <script src="js/home-news.js" defer></script>
 
  
     </body>

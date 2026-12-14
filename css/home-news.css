@@ -1,0 +1,144 @@
+.home-news {
+  width: min(1080px, calc(100% - 2 * clamp(1rem, 4vw, 2.5rem)));
+  margin: 0 auto;
+  padding: 0 0 clamp(1.5rem, 4vw, 3rem);
+  color: #203828;
+}
+
+.home-news-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+  margin-bottom: 0.85rem;
+}
+
+.home-news-bar h2 {
+  margin: 0;
+  font-size: clamp(1.5rem, 3.2vw, 2.1rem);
+  line-height: 1.25;
+  font-weight: 600;
+}
+
+.home-news a.home-news-all {
+  color: #28583b;
+  text-decoration: underline;
+  text-underline-offset: 0.22em;
+}
+
+.home-news-slides {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: 100%;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  border: 1px solid #c9dbcc;
+  border-radius: 0.5rem;
+  background: #edf5ee;
+}
+
+.home-news-slide {
+  display: flex;
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.home-news a.home-news-story {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: center;
+  width: 100%;
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-news-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.home-news-copy {
+  display: grid;
+  gap: 0.6rem;
+  padding: clamp(1rem, 3.6vw, 2.65rem);
+}
+
+.home-news-meta {
+  color: #42624d;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.home-news-title {
+  font-size: clamp(1.22rem, 2.4vw, 1.9rem);
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+  text-decoration-color: #62826b;
+}
+
+.home-news a:hover {
+  box-shadow: none;
+}
+
+.home-news-story:hover .home-news-title {
+  text-decoration-thickness: 2px;
+}
+
+.home-news :is(a, button, .home-news-slides):focus-visible {
+  outline: 2px solid #28583b;
+  outline-offset: 3px;
+}
+
+.home-news .home-news-story:focus-visible {
+  outline-offset: -4px;
+}
+
+.home-news-controls:not([hidden]) {
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.5rem;
+  margin-top: 0.75rem;
+}
+
+.home-news-controls button {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 0.4rem 0.65rem;
+  border: 1px solid #a8c0ad;
+  border-radius: 0.375rem;
+  background: #fff;
+  color: #28583b;
+  font-size: 0.875rem;
+  line-height: 1.25;
+  cursor: pointer;
+}
+
+.home-news-controls button:hover {
+  background: #edf5ee;
+}
+
+@media (max-width: 620px) {
+  .head .seed-img {
+    width: min(100%, 400px);
+    height: auto;
+    aspect-ratio: 200 / 163;
+    margin-block: clamp(2.5rem, 8vh, 4.5rem);
+    background-size: contain;
+  }
+
+  .home-news a.home-news-story {
+    grid-template-columns: minmax(0, 1fr);
+    align-content: start;
+  }
+}
