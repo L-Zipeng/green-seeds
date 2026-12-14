@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex">
+    <base href="/">
+    <script>
+        const siteBase = document.querySelector("base");
+        if (location.protocol === "file:") {
+            siteBase.href = new URL("../", location.href).href;
+        } else if (/^\/green-seeds(?:\/|$)/.test(location.pathname)) {
+            siteBase.href = "/green-seeds/";
+        }
+    </script>
+    <title>Page not found | Green Seeds Project</title>
+    <link rel="alternate" hreflang="zh-CN" href="./404.html">
+    <link rel="alternate" hreflang="en" href="./en/404.html">
+    <link rel="icon" href="favicon.ico">
+    <link rel="stylesheet" href="css/site.css">
+</head>
+<body class="modern-site">
+    <a class="skip-link" href="./en/404.html#main">Skip to main content</a>
+    <header class="site-header">
+        <div class="site-shell header-inner">
+            <a class="site-brand site-brand--wordmark" href="./en/" aria-label="Green Seeds Project">
+                <img src="img/logo.svg" width="800" height="280" alt="">
+            </a>
+            <nav class="site-nav" aria-label="Main navigation">
+                <a href="./en/news/">News</a>
+                <a href="./en/fresh-green.html">Fresh Green Award</a>
+                <a href="./en/research.html">Research</a>
+                <a href="./en/course.html">Courses</a>
+                <a href="./en/xfile.html">Environmental X-Files</a>
+                <a href="./en/about.html">About</a>
+            </nav>
+            <nav class="language-switch" aria-label="Language">
+                <a href="./404.html" lang="zh-CN" hreflang="zh-CN" aria-label="中文版">中文</a>
+                <a href="./en/404.html" lang="en" hreflang="en" aria-label="English" aria-current="page">EN</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main" class="site-shell content-page" tabindex="-1">
+        <h1>Page not found</h1>
+        <p class="page-intro">The page you requested may have moved.</p>
+        <p lang="zh-CN">你访问的页面可能已移动。</p>
+        <p><a href="./en/">Return to the homepage →</a></p>
+    </main>
+
+    <footer class="site-footer">
+        <div class="site-shell footer-inner">
+            <span>Green Seeds Project</span>
+            <a href="./en/about.html#contact">Contact</a>
+        </div>
+    </footer>
+</body>
+</html>
