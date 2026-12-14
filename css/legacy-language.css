@@ -1,0 +1,188 @@
+.localized-header .wrapper {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  align-items: center;
+  column-gap: clamp(12px, 2vw, 32px);
+  padding: 8px clamp(14px, 4vw, 50px);
+}
+
+.localized-header .logo {
+  width: 166px;
+  height: 58px;
+  background-size: contain;
+}
+
+.localized-header .header-nav {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  column-gap: clamp(8px, 1.5vw, 22px);
+}
+
+.localized-header .header-nav > a,
+.localized-header .language-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  height: auto;
+  padding: 0;
+  color: #28583b;
+  line-height: 1.4;
+  white-space: nowrap;
+}
+
+.localized-header .language-link {
+  justify-content: center;
+  min-width: 44px;
+  border: 1px solid #b2cbb8;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.localized-header .language-link:hover {
+  background: #edf5ee;
+  box-shadow: none;
+}
+
+.localized-header a:focus-visible {
+  outline: 2px solid #28583b;
+  outline-offset: 3px;
+}
+
+.translated-home .head .seed-img {
+  width: min(100%, 400px);
+  height: auto;
+  aspect-ratio: 200 / 163;
+  background-size: contain;
+}
+
+.translated-home .desc-wrap {
+  scroll-margin-top: 80px;
+}
+
+.translated-home .desc h2 {
+  font-size: 32px;
+  color: #2d8c48;
+  font-weight: 300;
+}
+
+@media (max-width: 800px) {
+  .localized-header .wrapper {
+    grid-template-columns: 1fr auto;
+  }
+
+  .localized-header .header-nav {
+    grid-area: 2 / 1 / auto / -1;
+    justify-content: flex-start;
+  }
+
+  .translated-home .desc {
+    margin-right: 0;
+    padding-inline: 1rem;
+  }
+
+  .translated-home .desc p,
+  .translated-home .desc .desc-img {
+    min-width: 0;
+  }
+}
+
+.localized-page {
+  color: #1d3025;
+  background: #faf8f0;
+  font-family: system-ui, -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  line-height: 1.75;
+}
+
+.localized-page .page-header {
+  border-bottom: 1px solid #cbd5c8;
+}
+
+.localized-page .content-wrap {
+  max-width: 1180px;
+  padding: clamp(2rem, 5vw, 4rem) clamp(1rem, 4vw, 2.5rem);
+}
+
+.localized-page .sub-content {
+  min-width: 0;
+  max-width: 52rem;
+}
+
+.localized-page .content-wrap section {
+  padding: clamp(1rem, 2.5vw, 1.75rem) 0;
+  border-color: #cbd5c8;
+}
+
+.localized-page .content-wrap .sub-nav {
+  padding-inline-start: 0;
+  border-color: #cbd5c8;
+}
+
+.localized-page .sub-nav li {
+  overflow-wrap: anywhere;
+}
+
+.localized-page .sub-content :is(h2, h3) {
+  color: #163c2e;
+  line-height: 1.35;
+}
+
+.localized-page .sub-content h3 {
+  font-size: clamp(1.15rem, 2.1vw, 1.55rem);
+}
+
+.localized-page .sub-content a:not(.btn) {
+  color: #205237;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.localized-page a:focus-visible {
+  outline: 2px solid #245439;
+  outline-offset: 4px;
+}
+
+.localized-page .content-wrap .project-updates {
+  padding: clamp(1.15rem, 3vw, 1.75rem);
+  background: #e4ecdf;
+  border: 1px solid #cbd5c8;
+  border-radius: 0.375rem;
+  margin-bottom: 0.75rem;
+}
+
+.localized-page .project-updates h3 {
+  margin-top: 0;
+}
+
+.localized-page .project-updates ul {
+  padding-inline-start: 1.25rem;
+}
+
+.localized-page .project-contact {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+.localized-page .project-contact div {
+  min-width: 0;
+}
+
+.localized-page .project-contact ul {
+  padding-inline-start: 1.25rem;
+  overflow-wrap: anywhere;
+}
+
+.localized-page footer {
+  border-top: 1px solid #cbd5c8;
+  background: transparent;
+  padding: 1.25rem clamp(1rem, 4vw, 2.5rem);
+}
+
+.localized-page footer p {
+  color: #475d51;
+  font-size: 0.875rem;
+}
