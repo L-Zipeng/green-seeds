@@ -389,5 +389,399 @@
                 }
             ]
         }
+    },
+    {
+        "slug": "bangkok-study-visit-2024",
+        "period": "2024-08-12",
+        "zh-CN": {
+            "period_label": "2024 年 8 月 12–16 日",
+            "topic": "访学回顾",
+            "title": "2024 绿色种子曼谷行｜从屋顶农场到国际组织",
+            "summary": "第二届新绿奖的五位学员在曼谷开展为期五天的访学，走访社区社会企业、研究机构、开发银行和联合国机构，了解环保实践如何从社区延伸到区域政策。",
+            "sections": [
+                {
+                    "id": "arrival",
+                    "heading": "第二届新绿奖学员在曼谷",
+                    "paragraphs": [
+                        "2024 年 8 月 12 日至 16 日，绿色种子计划组织并资助 2023 年第二届新绿奖的五位学员赴曼谷访学，由焦喜、白水陪同。学员与机构专家、项目负责人和创业者交流，从城市循环经济、气候适应和绿色金融看到环境工作的不同路径。"
+                    ]
+                },
+                {
+                    "id": "day-one",
+                    "heading": "第一天｜屋顶农场与旧物再利用",
+                    "paragraphs": [
+                        "在曼谷屋顶农场，项目负责人 Pareena Prayukvong 介绍了如何收集厨余垃圾、通过堆肥将其转化为土壤养分，再利用屋顶空间种植蔬菜。她还谈到民间社会组织如何与社区、政府和企业合作。",
+                        "学员观察了农场的堆肥设备，询问堆肥温度如何控制，并讨论了工人的工作条件、项目前期的市场调研、农场的运营模式以及气候变化对生产的影响。",
+                        "Second Chance Bangkok 是扎根于曼谷社区的社会企业。它收集旧衣物和家具，将适合的物品作为二手商品出售，并把部分材料改制成布袋、玩具等手工制品，为当地妇女创造就业机会。",
+                        "学员了解到，时装设计学生会与社区手工艺者合作，根据布料种类和用途设计产品，并把制作时间和人工计入定价。团队也谈到如何协调不同年龄和背景的同事，以及资金和现金流对持续运营带来的挑战。"
+                    ]
+                },
+                {
+                    "id": "sei",
+                    "heading": "第二天｜在 SEI 讨论湄公河气候风险",
+                    "paragraphs": [
+                        "斯德哥尔摩环境研究所（SEI）亚洲中心的研究人员介绍了湄公河可持续发展研究网络（SUMERNET）的工作，并邀请学员了解其青年专业人士网络。Chayanis Krittasudthacheewa 博士结合自己的经历，建议有志于国际机构工作的学生在学习阶段主动结识区域同行、了解当地机构的实际工作。",
+                        "在 SEI 的午餐学习会上，新绿奖学员朱安淇分享了自己的研究和所在课题组的洪水韧性项目。与会人员讨论了韧性建设与其他发展目标之间的权衡，以及不同地区的韧性如何比较。"
+                    ]
+                },
+                {
+                    "id": "adb",
+                    "heading": "第二天｜在亚洲开发银行了解气候融资",
+                    "paragraphs": [
+                        "亚洲开发银行（ADB）的 Srinivasan Ancha 博士介绍了银行为提高城市韧性、适应气候风险和减少温室气体排放而开展的工作，包括缓解城市热岛和改善排水。回应学员关于资助项目如何验收的提问时，他说明，气候适应是持续的过程，项目指标和监测机制需要结合国家、地区和具体风险设定。",
+                        "学员也询问了气候融资如何兼顾性别平等，以及如何识别项目中的「洗绿」。参与交流的亚洲备灾中心（ADPC）专家介绍了监测和预测干旱、降雨及作物产量的工具，以及如何通过居民常用的渠道传递预警信息。"
+                    ]
+                },
+                {
+                    "id": "unep",
+                    "heading": "第三天｜在联合国环境署连接科学与政策",
+                    "paragraphs": [
+                        "在联合国环境规划署（UNEP）驻曼谷办公室，Mahesh Pradhan 介绍了气候变化、生物多样性丧失、污染与废弃物三重行星危机。谈到气候行动时，他重点介绍了减缓、适应、融资和技术转移，并结合自己的工作经验讨论了如何把科学证据纳入政策制定。",
+                        "交流中，他建议学员思考自己更喜欢参与全球议题还是在地方推动具体实践，以及将来如何把两个尺度的工作联系起来。"
+                    ]
+                },
+                {
+                    "id": "dots-coffee",
+                    "heading": "第三天｜Dots Coffee 的包容性就业实践",
+                    "paragraphs": [
+                        "在 Dots Coffee，创办人 Gavin 介绍了咖啡店如何培训视障员工独立制作咖啡和运营门店，并通过合作伙伴拓展就业机会。学员与他交流了培训、门店管理，以及企业如何让视障人士发挥专业能力。"
+                    ]
+                },
+                {
+                    "id": "whatnot",
+                    "heading": "第三天｜在 Whatnot Startup Studio 交流创业实践",
+                    "paragraphs": [
+                        "学员还走访了支持初创企业的 Whatnot Startup Studio，与当地创业者交流，了解他们如何把早期想法转化为实际项目。"
+                    ]
+                },
+                {
+                    "id": "reflections",
+                    "heading": "访学之后",
+                    "paragraphs": [
+                        "从社区企业到国际组织，不同机构处理的议题和工作方式各有侧重。通过与从业者面对面交流，学员得以把自己在学校关注的问题与一线工作联系起来，并进一步思考学业选择和职业方向。"
+                    ]
+                },
+                {
+                    "id": "credits",
+                    "heading": "原文署名",
+                    "paragraphs": [
+                        "图文：朱安淇、刘子鹏。原文排版：亢泽敏。"
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "period_label": "August 12–16, 2024",
+            "topic": "Study visit",
+            "title": "Green Seeds in Bangkok in 2024",
+            "summary": "Five recipients of the second Fresh Green Award visited community enterprises, research institutions, a development bank, and a United Nations office on a five-day study trip. They saw how environmental work connects community practice with regional policy.",
+            "sections": [
+                {
+                    "id": "arrival",
+                    "heading": "Five Fresh Green Award recipients visit Bangkok",
+                    "paragraphs": [
+                        "The Green Seeds Project organized and funded a study visit to Bangkok for the five recipients of the 2023 Fresh Green Award, from August 12 to 16, 2024. Xi Jiao and Baishui accompanied the group. Through conversations with researchers, project managers, and entrepreneurs, the students explored urban resource reuse, climate adaptation, green finance, and careers in environmental work."
+                    ]
+                },
+                {
+                    "id": "day-one",
+                    "heading": "Day 1 | Rooftop farming and giving used goods another life",
+                    "paragraphs": [
+                        "At Bangkok Rooftop Farm, project lead Pareena Prayukvong explained how the farm collects food waste, composts it, and uses the resulting nutrients to grow vegetables on a roof. She also described how civil society organizations work with communities, government, and businesses.",
+                        "The students examined the composting equipment and asked how the farm manages temperature during composting. They also discussed working conditions, the early market research behind the project, its business model, and the effects of climate change on production.",
+                        "Second Chance Bangkok is a community-based social enterprise. It collects used clothing and furniture, resells items that can still be used, and turns some of the material into bags, toys, and other handmade goods. The enterprise provides employment opportunities for local women.",
+                        "The students learned how fashion design students and community artisans sort fabrics, develop products, and price them based on the labor required. The team also discussed working with people of different ages and backgrounds and the challenge of keeping cash flow stable."
+                    ]
+                },
+                {
+                    "id": "sei",
+                    "heading": "Day 2 | Climate risk in the Mekong region at SEI",
+                    "paragraphs": [
+                        "Researchers at the Stockholm Environment Institute’s Asia Centre introduced the work of the Sustainable Mekong Research Network (SUMERNET) and its young professionals network. Drawing on her experience, Dr. Chayanis Krittasudthacheewa encouraged students interested in international organizations to build relationships with regional colleagues and learn how local institutions work while they are still studying.",
+                        "At an SEI Lunch & Learn, Fresh Green Award recipient Anqi Zhu shared her research and her research group’s work on flood resilience. Participants discussed trade-offs between resilience and other development goals, and how to compare resilience across places."
+                    ]
+                },
+                {
+                    "id": "adb",
+                    "heading": "Day 2 | Climate finance at the Asian Development Bank",
+                    "paragraphs": [
+                        "Dr. Srinivasan Ancha introduced the Asian Development Bank’s work on urban resilience, climate adaptation, and emissions reduction, including measures to address urban heat and improve drainage. In response to a question about evaluating funded projects, he described climate adaptation as an ongoing process whose indicators and monitoring need to reflect local risks and conditions.",
+                        "Students also asked how climate finance can advance gender equality and how to recognize greenwashing. An expert from the Asian Disaster Preparedness Center (ADPC) demonstrated tools for monitoring and forecasting drought, rainfall, and crop yields, and discussed how familiar communication channels can carry warnings to residents."
+                    ]
+                },
+                {
+                    "id": "unep",
+                    "heading": "Day 3 | From science to policy at UNEP",
+                    "paragraphs": [
+                        "At the United Nations Environment Programme (UNEP) office in Bangkok, Mahesh Pradhan discussed the triple planetary crisis of climate change, biodiversity loss, and pollution and waste. He highlighted mitigation, adaptation, finance, and technology transfer, drawing on his experience to explain how scientific evidence can inform policy decisions.",
+                        "He encouraged the students to consider whether they are most drawn to global policy or practical work at the local level, and to think about how they might connect those two scales in their careers."
+                    ]
+                },
+                {
+                    "id": "dots-coffee",
+                    "heading": "Day 3 | Inclusive employment at Dots Coffee",
+                    "paragraphs": [
+                        "At Dots Coffee, founder Gavin described how the café trains visually impaired staff to prepare coffee and run the shop, and how partnerships help create employment opportunities. The students asked about staff training, day-to-day management, and how businesses can give visually impaired workers opportunities to use their professional skills."
+                    ]
+                },
+                {
+                    "id": "whatnot",
+                    "heading": "Day 3 | Early-stage entrepreneurship at Whatnot Startup Studio",
+                    "paragraphs": [
+                        "The group also visited Whatnot Startup Studio, which supports early-stage businesses. Conversations with local entrepreneurs gave the students a look at how they turn initial ideas into working projects."
+                    ]
+                },
+                {
+                    "id": "reflections",
+                    "heading": "After the visit",
+                    "paragraphs": [
+                        "Each organization approached environmental and social questions from a different vantage point. Conversations with people doing this work helped the students connect the questions they were studying to practical decisions and consider what they wanted to do next."
+                    ]
+                },
+                {
+                    "id": "credits",
+                    "heading": "Original credits",
+                    "paragraphs": [
+                        "Text and photos by Anqi Zhu and Zipeng Liu. Original layout by Zemin Kang."
+                    ]
+                }
+            ]
+        },
+        "cover": {
+            "file": "sei-cover.webp",
+            "zh-CN": {
+                "alt": "新绿访学团和斯德哥尔摩环境研究所亚洲中心的同事站在研究所标志前。",
+                "caption": "2024 年 8 月，新绿奖学员与 SEI 亚洲中心的同事在曼谷合影。"
+            },
+            "en": {
+                "alt": "The Fresh Green visitors and SEI Asia colleagues pose in front of the institute’s sign.",
+                "caption": "Fresh Green Award recipients and SEI Asia colleagues in Bangkok, August 2024."
+            },
+            "width": 1760,
+            "height": 1415
+        },
+        "section_photos": {
+            "day-one": [
+                {
+                    "file": "rooftop-farm.webp",
+                    "zh-CN": {
+                        "alt": "拼图展示屋顶菜地、现场讲解、堆肥设备和一排排幼苗。",
+                        "caption": "在曼谷屋顶农场，访学团了解厨余如何变成种植蔬菜的堆肥。"
+                    },
+                    "en": {
+                        "alt": "A collage shows rooftop planting beds, an on-site discussion, composting equipment, and rows of seedlings.",
+                        "caption": "At Bangkok Rooftop Farm, the group learned how food waste becomes compost for growing vegetables."
+                    },
+                    "width": 960,
+                    "height": 3999
+                },
+                {
+                    "file": "second-chance.webp",
+                    "zh-CN": {
+                        "alt": "拼图展示 Second Chance Bangkok 的旧布料、仓储货架和手工制作现场。",
+                        "caption": "Second Chance Bangkok 将旧衣物和布料重新用于制作日常用品。"
+                    },
+                    "en": {
+                        "alt": "A collage shows salvaged fabrics, storage shelves, and people making goods at Second Chance Bangkok.",
+                        "caption": "Second Chance Bangkok reuses donated clothing and fabrics to make everyday goods."
+                    },
+                    "width": 960,
+                    "height": 3419
+                }
+            ],
+            "sei": [
+                {
+                    "file": "sei-discussion.webp",
+                    "zh-CN": {
+                        "alt": "学员与 SEI 研究人员围坐会议桌交流。",
+                        "caption": "新绿访学团与 SEI 亚洲中心研究人员交流。"
+                    },
+                    "en": {
+                        "alt": "Students and SEI researchers talk around a meeting table.",
+                        "caption": "The Fresh Green group in discussion with researchers from SEI Asia."
+                    },
+                    "width": 1760,
+                    "height": 1061
+                },
+                {
+                    "file": "sei-lunch-learn.webp",
+                    "zh-CN": {
+                        "alt": "与会人员围坐在会议室，前方投影展示研究内容。",
+                        "caption": "朱安淇在 SEI 的午餐学习会上分享洪水韧性相关研究。"
+                    },
+                    "en": {
+                        "alt": "Participants sit around a conference room table with research slides projected at the front.",
+                        "caption": "Anqi Zhu shares research on flood resilience at the SEI Lunch & Learn."
+                    },
+                    "width": 1760,
+                    "height": 904
+                },
+                {
+                    "file": "sei-group.webp",
+                    "zh-CN": {
+                        "alt": "访学团和 SEI 同事在研究所标志及湄公河研究网络展板前合影。",
+                        "caption": "新绿访学团与 SEI 亚洲中心同事合影。"
+                    },
+                    "en": {
+                        "alt": "The visitors and SEI colleagues pose in front of the institute’s sign and Mekong research network banners.",
+                        "caption": "The Fresh Green study group with SEI Asia colleagues."
+                    },
+                    "width": 1760,
+                    "height": 1320
+                }
+            ],
+            "adb": [
+                {
+                    "file": "adb-visit.webp",
+                    "zh-CN": {
+                        "alt": "访学团与参与交流的工作人员站在亚洲开发银行标志下。",
+                        "caption": "新绿访学团到访亚洲开发银行，交流气候融资与城市韧性。"
+                    },
+                    "en": {
+                        "alt": "The study group and staff pose beneath the Asian Development Bank logo.",
+                        "caption": "The group visited the Asian Development Bank to discuss climate finance and urban resilience."
+                    },
+                    "width": 1760,
+                    "height": 1320
+                }
+            ],
+            "unep": [
+                {
+                    "file": "unep-mahesh-pradhan.webp",
+                    "zh-CN": {
+                        "alt": "新绿访学团成员与 Mahesh Pradhan 站在彩色艺术作品前。",
+                        "caption": "新绿访学团在曼谷与联合国环境规划署的 Mahesh Pradhan 合影。"
+                    },
+                    "en": {
+                        "alt": "Fresh Green visitors and Mahesh Pradhan stand in front of a brightly colored artwork.",
+                        "caption": "The Fresh Green group with UNEP’s Mahesh Pradhan in Bangkok."
+                    },
+                    "width": 1279,
+                    "height": 1706
+                }
+            ],
+            "dots-coffee": [
+                {
+                    "file": "dots-coffee-discussion.webp",
+                    "zh-CN": {
+                        "alt": "几位访学团成员在咖啡店桌前与 Dots Coffee 创办人交流。",
+                        "caption": "新绿奖学员向 Dots Coffee 创办人 Gavin 了解员工培训与门店运营。"
+                    },
+                    "en": {
+                        "alt": "Members of the study group speak with the founder of Dots Coffee at a café table.",
+                        "caption": "Fresh Green Award recipients ask Dots Coffee founder Gavin about staff training and café operations."
+                    },
+                    "width": 1760,
+                    "height": 1320
+                },
+                {
+                    "file": "dots-coffee-group.webp",
+                    "zh-CN": {
+                        "alt": "访学团成员和 Dots Coffee 创办人站在咖啡店柜台前合影。",
+                        "caption": "新绿访学团与 Dots Coffee 创办人合影。"
+                    },
+                    "en": {
+                        "alt": "Members of the study group pose with the founder of Dots Coffee in front of the café counter.",
+                        "caption": "The Fresh Green group with the founder of Dots Coffee."
+                    },
+                    "width": 1760,
+                    "height": 1303
+                }
+            ]
+        }
+    },
+    {
+        "slug": "fresh-green-award-launch-2021",
+        "period": "2021-06-11",
+        "zh-CN": {
+            "period_label": "2021 年 6 月 11 日",
+            "topic": "新绿奖",
+            "title": "新绿奖在第二届黄浦江节现场发布",
+            "summary": "绿色种子计划在上海正式发布首届新绿奖。来自环保社团、学界与公益机构的代表在黄浦江论坛共同启动这一面向青年学生的项目。",
+            "sections": [
+                {
+                    "id": "launch",
+                    "heading": "在黄浦江论坛发布",
+                    "paragraphs": [
+                        "2021 年 6 月 11 日，新绿奖在上海绿地万豪酒店举行的第二届黄浦江节·黄浦江论坛「倡议与行动」环节正式发布。新绿奖协调人钱晨煜向与会嘉宾介绍了奖项发起的缘由、首届评选范围、年度计划及评审规则。",
+                        "发布仪式上，上海长三角人类生态科技发展中心理事长陶康华教授、上海大学生生态环境联盟指导老师孙伟华、钱晨煜和三位学生代表共同启动了新绿奖。"
+                    ]
+                },
+                {
+                    "id": "message",
+                    "heading": "来自李来来博士的寄语",
+                    "paragraphs": [
+                        "新绿奖评委、斯德哥尔摩环境研究所前全球副主任李来来博士从北京发来视频，祝贺奖项发布。她鼓励青年学生深入探索环境领域，发挥自身所长，为解决现实中的环境问题贡献力量。"
+                    ]
+                },
+                {
+                    "id": "first-cohort",
+                    "heading": "首届征集如何开展",
+                    "paragraphs": [
+                        "新绿奖由绿色种子计划发起，上海大学生生态环境联盟主办。首届评选主要面向联盟在上海 33 所高校的 36 家成员社团中的学生，接受社团推荐和个人自荐。首届申请于 2021 年 8 月 31 日截止。"
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "period_label": "June 11, 2021",
+            "topic": "Fresh Green Award",
+            "title": "The Fresh Green Award launches at the second Huangpu River Festival",
+            "summary": "Green Seeds introduced the first Fresh Green Award in Shanghai. Representatives from university environmental clubs, academia, and nonprofit organizations helped launch the program at the Huangpu River Forum.",
+            "sections": [
+                {
+                    "id": "launch",
+                    "heading": "Launching at the Huangpu River Forum",
+                    "paragraphs": [
+                        "On June 11, 2021, the Fresh Green Award was launched during the Initiatives and Action session of the second Huangpu River Festival and Forum, held at the Shanghai Marriott Hotel Riverside. Award coordinator Chenyu Qian explained how the award came about and outlined the first year’s eligibility, plans, and selection criteria.",
+                        "Professor Kanghua Tao, chair of the Shanghai Yangtze River Delta Human Ecology Science and Technology Development Center, Weihua Sun, an advisor to the Shanghai University Student Ecological Environment Alliance, Chenyu Qian, and three student representatives joined the launch ceremony."
+                    ]
+                },
+                {
+                    "id": "message",
+                    "heading": "A message from Lailai Li",
+                    "paragraphs": [
+                        "Dr. Lailai Li, a member of the award’s judging panel and a former global deputy director of the Stockholm Environment Institute, sent a video greeting from Beijing. She encouraged students to explore environmental work and use their skills to address environmental problems."
+                    ]
+                },
+                {
+                    "id": "first-cohort",
+                    "heading": "The inaugural call for applications",
+                    "paragraphs": [
+                        "The Green Seeds Project initiated the award, and the Shanghai University Student Ecological Environment Alliance organized it. The inaugural call focused on students from the alliance’s 36 member clubs at 33 universities in Shanghai. It accepted club nominations and direct applications through August 31, 2021."
+                    ]
+                }
+            ]
+        },
+        "cover": {
+            "file": "huangpu-river-forum.webp",
+            "zh-CN": {
+                "alt": "黄浦江论坛会场内，参会者面向前方屏幕就座。",
+                "caption": "第二届黄浦江节·黄浦江论坛现场。"
+            },
+            "en": {
+                "alt": "Attendees sit facing a large screen in the Huangpu River Forum conference hall.",
+                "caption": "The forum at the second Huangpu River Festival."
+            },
+            "width": 419,
+            "height": 279
+        },
+        "section_photos": {
+            "message": [
+                {
+                    "file": "li-lailai.webp",
+                    "zh-CN": {
+                        "alt": "李来来博士坐在一间有落地窗和绿植的房间里录制寄语。",
+                        "caption": "新绿奖评委李来来博士从北京发来视频寄语。"
+                    },
+                    "en": {
+                        "alt": "Dr. Lailai Li records her remarks in a room with large windows and plants.",
+                        "caption": "Award judge Lailai Li sent a video greeting from Beijing."
+                    },
+                    "width": 913,
+                    "height": 498
+                }
+            ]
+        }
     }
 ]
