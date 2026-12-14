@@ -11,18 +11,19 @@
     <link rel="stylesheet" href="../css/normalize.css">
     <link rel="stylesheet" href="../css/main.min.css">
     <link rel="stylesheet" href="../css/legacy-language.css">
+    <link rel="stylesheet" href="../css/home-news.css">
 </head>
 <body class="translated-home">
     <header class="page-header localized-header">
         <div class="wrapper">
             <a href="./" class="logo" aria-label="Green Seeds Project home"></a>
             <nav class="header-nav" aria-label="Main navigation">
-                <a href="./research.html">Student research</a>
-                <a href="./course.html">Online courses</a>
-                <a href="./xfile.html">Environmental X-Files</a>
-                <a href="./fresh-green.html">Fresh Green Award</a>
-                <a href="./about.html">About</a>
                 <a href="./news/">News</a>
+                <a href="./fresh-green.html">Fresh Green Award</a>
+                <a href="./research.html">Research</a>
+                <a href="./course.html">Courses</a>
+                <a href="./xfile.html">Environmental X-Files</a>
+                <a href="./about.html">About</a>
             </nav>
             <a class="language-link" href="../" lang="zh-CN" hreflang="zh-CN" aria-label="中文版">中文</a>
         </div>
@@ -33,6 +34,58 @@
             <h1 data-sr="enter bottom ease-out 50px">Everyone is a <b>green seed</b></h1>
             <div class="seed-img" data-sr="wait .3s enter bottom" aria-hidden="true"></div>
         </section>
+
+        <!-- Home news start -->
+        <section class="home-news" data-home-news aria-labelledby="home-news-title">
+            <div class="home-news-bar">
+                <h2 id="home-news-title">Project news</h2>
+                <a class="home-news-all" href="./news/">All news</a>
+            </div>
+            <ol class="home-news-slides" id="home-news-slides" data-home-news-slides role="list" aria-label="News stories" tabindex="0">
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/fresh-green-award-2026.html" aria-labelledby="home-news-fresh-green-award-2026">
+                        <img class="home-news-image" src="../news/media/fresh-green-award-2026/jia-tian-fieldwork.webp" alt="Jia Tian checks her phone in a wooded area with a camera trap beside her." width="1305" height="1740" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">Fresh Green Award · <time datetime="2026">2026 cohort</time></span>
+                            <span class="home-news-title" id="home-news-fresh-green-award-2026">Meet the three 2026 Fresh Green Award recipients</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/bangkok-study-visit-2025.html" aria-labelledby="home-news-bangkok-study-visit-2025">
+                        <img class="home-news-image" src="../news/media/bangkok-study-visit-2025/iucn-arrival.webp" alt="Four members of the study group stand beneath the outdoor sign for the IUCN Asia Regional Office." width="1760" height="1320" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">Study visit recap · <time datetime="2025-08">August 2025</time></span>
+                            <span class="home-news-title" id="home-news-bangkok-study-visit-2025">A Fresh Green study visit to Bangkok</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/bangkok-study-visit-2024.html" aria-labelledby="home-news-bangkok-study-visit-2024">
+                        <img class="home-news-image" src="../news/media/bangkok-study-visit-2024/sei-cover.webp" alt="The Fresh Green visitors and SEI Asia colleagues pose in front of the institute’s sign." width="1760" height="1415" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">Study visit · <time datetime="2024-08-12">August 12–16, 2024</time></span>
+                            <span class="home-news-title" id="home-news-bangkok-study-visit-2024">Green Seeds in Bangkok in 2024</span>
+                        </span>
+                    </a>
+                </li>
+                <li class="home-news-slide">
+                    <a class="home-news-story" href="./news/fresh-green-award-launch-2021.html" aria-labelledby="home-news-fresh-green-award-launch-2021">
+                        <img class="home-news-image" src="../news/media/fresh-green-award-launch-2021/huangpu-river-forum.webp" alt="Attendees sit facing a large screen in the Huangpu River Forum conference hall." width="419" height="279" loading="lazy" decoding="async">
+                        <span class="home-news-copy">
+                            <span class="home-news-meta">Fresh Green Award · <time datetime="2021-06-11">June 11, 2021</time></span>
+                            <span class="home-news-title" id="home-news-fresh-green-award-launch-2021">The Fresh Green Award launches at the second Huangpu River Festival</span>
+                        </span>
+                    </a>
+                </li>
+            </ol>
+            <div class="home-news-controls" hidden>
+                <button type="button" data-home-news-previous aria-controls="home-news-slides" aria-label="Previous story">‹</button>
+                <button type="button" data-home-news-toggle aria-controls="home-news-slides" data-pause-label="Pause slideshow" data-play-label="Play slideshow">Pause slideshow</button>
+                <button type="button" data-home-news-next aria-controls="home-news-slides" aria-label="Next story">›</button>
+            </div>
+        </section>
+        <!-- Home news end -->
 
         <div class="desc-wrap" id="programs">
             <section class="desc">
@@ -79,5 +132,6 @@
 
     <script src="../js/vendor/scrollReveal.min.js"></script>
     <script>window.sr = new scrollReveal();</script>
+    <script src="../js/home-news.js" defer></script>
 </body>
 </html>
