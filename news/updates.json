@@ -391,6 +391,179 @@
         }
     },
     {
+        "slug": "fresh-green-award-2024-25",
+        "period": "2025-04-26",
+        "zh-CN": {
+            "period_label": "2025 年 4 月 26 日",
+            "topic": "新绿奖",
+            "title": "第三届新绿奖获奖人展示",
+            "summary": "在 2024–2025 年度新绿奖线上颁奖仪式上，四位获奖人分享了他们在校园植物调查、水处理、海洋保护与可持续商业领域的研究和实践。",
+            "sections": [
+                {
+                    "id": "ruoyue-li",
+                    "heading": "李若月｜校园植物调查与生态保护",
+                    "paragraphs": [
+                        "李若月是西北工业大学生态学研究生。她自学植物分类学，和团队用三年时间完成校园木本植物普查。在建设校园植物网的过程中，她带领团队学习科普写作和科学摄影，并开设「校园植物广播」介绍校内植物动态，累计浏览量超过 18 万次，读者群超过 240 人。团队历时四年出版校园植物图鉴，收录了 54 科、184 种校园木本植物。",
+                        "参与环保组织的活动让李若月接触到生态保护，也让她亲眼看到人类活动与自然保护之间的矛盾。她由此决定转向生态学，研究城市高校草坪的植物多样性，以及植物与植食者、传粉者的关系。"
+                    ]
+                },
+                {
+                    "id": "mingshuo-jiao",
+                    "heading": "焦明硕｜水处理研究与校园环保行动",
+                    "paragraphs": [
+                        "焦明硕是同济大学环境科学专业 2021 级本科生，直博清华大学环境学院。他在现场介绍了高温高硬煤气化灰水的电絮凝处理、锰铁体系与过一硫酸盐（PMS）强化混凝，以及电催化反硝化的技术经济分析。他还分享了以第一作者和第二作者身份发表的各一篇论文及两项专利。",
+                        "在同济大学绿色之路协会，他参与组织「治水清源」等主题活动，吸引 500 多人参与。担任社区辅导员期间，他把环保议题融入社区文化节，还策划了雷锋日垃圾捡拾活动。"
+                    ]
+                },
+                {
+                    "id": "yuqian-xu",
+                    "heading": "徐俣骞｜海洋保护、社会创新与可持续商业",
+                    "paragraphs": [
+                        "徐俣骞在浙江大学学习环境工程，后获瑞典皇家理工学院可持续技术硕士学位。她曾随全国大学生绿色营调研红树林保护区，也通过北京根与芽长风行动青年环境领袖培育项目设计海草床保护研究，在渤海沿岸开展调研。",
+                        "作为舟山青浜岛零废弃海岛项目的驻岛志愿者，她与伙伴发起「玻浪」，用海玻璃讲述海洋垃圾问题，并把部分所得用于公益。她也曾在环保国企的低碳发展中心参与行业政策研究与地方实践，在 Impact Hub 上海实习期间接触了商业绿色转型和可持续技术咨询。"
+                    ]
+                },
+                {
+                    "id": "he-yang",
+                    "heading": "杨贺｜地下水除氟研究与中学科普",
+                    "paragraphs": [
+                        "杨贺在中国科学技术大学环境科学与工程系读本科。他关注皖北地下水氟超标问题，研究使用镧基金属有机骨架电极去除水中的氟离子。据他在颁奖仪式上的展示，试验中的氟离子去除率为 92%，估算成本较传统方法低 40%。该项目获得安徽省大学生生态环境创新大赛特等奖，其大学生研究计划获评 A+。",
+                        "杨贺还在科大附中开设了为期一学年的《人文地理与趣味化学》第二课堂课程，借助普鲁士蓝显色实验讲解污水净化，让学生亲手操作并记录颜色变化。"
+                    ]
+                },
+                {
+                    "heading": "颁奖交流",
+                    "paragraphs": [
+                        "湖南大学吴若希老师与四位获奖人交流，建议焦明硕把几个研究项目串成一条清晰的主线。他还与李若月讨论了保护校园植物的意义，李若月与大家分享了玉兰的演化史。",
+                        "本届获奖人来自长三角、珠三角以外的国内地区及海外高校，专业涵盖生态学、可持续技术、环境科学与环境工程。颁奖仪式上，项目介绍了当届的后续支持，包括导师指导、实习推荐，以及资助学员参加国际环境与可持续发展会议、赴曼谷国际组织访学。"
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "period_label": "April 26, 2025",
+            "topic": "Fresh Green Award",
+            "title": "Meet the four recipients of the third Fresh Green Award",
+            "summary": "At the 2024–2025 online award ceremony, four recipients shared their work on campus plants, water treatment, marine conservation, and sustainable business.",
+            "sections": [
+                {
+                    "id": "ruoyue-li",
+                    "heading": "Ruoyue Li · Campus plants and ecological conservation",
+                    "paragraphs": [
+                        "Ruoyue Li was a graduate student in ecology at Northwestern Polytechnical University. She taught herself plant taxonomy and spent three years surveying woody plants on campus with her team. As they built a campus plant website, she led the team in learning science writing and photography. Their campus plant bulletin received more than 180,000 views and gained a reader group of over 240 people. The team spent four years preparing an illustrated guide documenting 184 woody plant species across 54 families.",
+                        "Working with environmental organizations brought her into contact with conservation and showed her where human activities conflict with protecting nature. She switched to ecology and began studying plant diversity, herbivory, and pollination on urban university lawns."
+                    ]
+                },
+                {
+                    "id": "mingshuo-jiao",
+                    "heading": "Mingshuo Jiao · Water treatment and campus organizing",
+                    "paragraphs": [
+                        "Mingshuo Jiao entered Tongji University’s undergraduate environmental science program in 2021 and secured direct entry to the PhD program at Tsinghua University’s School of Environment. He presented his work on electrocoagulation for hot, high-hardness coal gasification graywater, manganese–iron and peroxymonosulfate (PMS) enhanced coagulation, and a techno-economic analysis of electrocatalytic denitrification. He also shared one first-author paper, one second-author paper, and two patents.",
+                        "At Tongji’s Green Road Association, he helped organize activities around water protection that drew more than 500 participants. As a community adviser, he incorporated environmental activities into a community festival and organized litter collection on Lei Feng Day."
+                    ]
+                },
+                {
+                    "id": "yuqian-xu",
+                    "heading": "Yuqian Xu · Marine conservation, social innovation, and sustainable business",
+                    "paragraphs": [
+                        "Yuqian Xu studied environmental engineering at Zhejiang University and earned a master’s in sustainable technology at KTH Royal Institute of Technology. She carried out fieldwork at a mangrove reserve through the national student Green Camp. Through a youth environmental leadership program run by Beijing Roots & Shoots, she designed a seagrass conservation study and carried out fieldwork along the Bohai coast.",
+                        "While volunteering with the zero-waste island initiative on Qingbang Island in Zhoushan, she co-founded Bolang, a project that used sea glass to raise awareness of marine litter and put some proceeds toward public-interest work. She also worked on policy research and local initiatives at a state-owned environmental company’s low-carbon development center, and on green business transitions and sustainable technology consulting during an internship at Impact Hub Shanghai."
+                    ]
+                },
+                {
+                    "id": "he-yang",
+                    "heading": "He Yang · Groundwater fluoride removal and science outreach",
+                    "paragraphs": [
+                        "He Yang was an undergraduate in environmental science and engineering at the University of Science and Technology of China. He studied excess fluoride in groundwater in northern Anhui using a lanthanum-based metal–organic framework electrode. In his presentation, he reported 92% fluoride removal in the experiment and estimated that costs were 40% lower than for the conventional method. The work won the top prize in Anhui’s university student environmental innovation competition. His undergraduate research program received an A+.",
+                        "He also taught a yearlong extracurricular course on human geography and chemistry at the university’s affiliated secondary school. He used a Prussian blue color demonstration to teach water treatment and had students record what they observed."
+                    ]
+                },
+                {
+                    "heading": "Discussion at the ceremony",
+                    "paragraphs": [
+                        "Ruoxi Wu of Hunan University offered feedback on the presentations. He encouraged Jiao to connect his research projects more clearly and discussed the value of protecting campus plants with Li, who shared the evolutionary history of magnolias.",
+                        "The cohort included recipients from regions beyond the Yangtze and Pearl River deltas and from universities abroad, with backgrounds in ecology, sustainable technology, environmental science, and environmental engineering. At the ceremony, the project outlined follow-up support for the cohort, including mentoring, internship referrals, and funded participation in environmental and sustainability conferences and study visits to international organizations in Bangkok."
+                    ]
+                }
+            ]
+        },
+        "cover": {
+            "file": "recipients.webp",
+            "width": 1500,
+            "height": 900,
+            "zh-CN": {
+                "alt": "获奖人肖像，依次为李若月、焦明硕、徐俣骞、杨贺。",
+                "caption": "从左至右依次为李若月、焦明硕、徐俣骞、杨贺。"
+            },
+            "en": {
+                "alt": "Portraits of award recipients Ruoyue Li, Mingshuo Jiao, Yuqian Xu, and He Yang.",
+                "caption": "From left to right, Ruoyue Li, Mingshuo Jiao, Yuqian Xu, and He Yang."
+            }
+        },
+        "section_photos": {
+            "ruoyue-li": [
+                {
+                    "file": "ruoyue-li.webp",
+                    "width": 925,
+                    "height": 1080,
+                    "zh-CN": {
+                        "alt": "李若月手捧花束，站在绿树间。",
+                        "caption": "李若月"
+                    },
+                    "en": {
+                        "alt": "Ruoyue Li holds a bouquet of flowers among green trees.",
+                        "caption": "Ruoyue Li"
+                    }
+                }
+            ],
+            "mingshuo-jiao": [
+                {
+                    "file": "mingshuo-jiao.webp",
+                    "width": 721,
+                    "height": 1080,
+                    "zh-CN": {
+                        "alt": "焦明硕围着浅蓝色围巾，站在金黄色的树叶间。",
+                        "caption": "焦明硕"
+                    },
+                    "en": {
+                        "alt": "Mingshuo Jiao wears a light blue scarf among golden autumn leaves.",
+                        "caption": "Mingshuo Jiao"
+                    }
+                }
+            ],
+            "yuqian-xu": [
+                {
+                    "file": "yuqian-xu.webp",
+                    "width": 661,
+                    "height": 1080,
+                    "zh-CN": {
+                        "alt": "徐俣骞身穿红色外套，倚在盛开的樱花树旁。",
+                        "caption": "徐俣骞"
+                    },
+                    "en": {
+                        "alt": "Yuqian Xu wears a red jacket next to a flowering cherry tree.",
+                        "caption": "Yuqian Xu"
+                    }
+                }
+            ],
+            "he-yang": [
+                {
+                    "file": "he-yang.webp",
+                    "width": 874,
+                    "height": 1080,
+                    "zh-CN": {
+                        "alt": "杨贺身穿白色上衣、佩戴赛事号码布，站在林荫道旁。",
+                        "caption": "杨贺"
+                    },
+                    "en": {
+                        "alt": "He Yang stands by a tree-lined path wearing a white shirt and a race bib.",
+                        "caption": "He Yang"
+                    }
+                }
+            ]
+        }
+    },
+    {
         "slug": "bangkok-study-visit-2024",
         "period": "2024-08-12",
         "zh-CN": {
@@ -686,6 +859,216 @@
                     },
                     "width": 1760,
                     "height": 1303
+                }
+            ]
+        }
+    },
+    {
+        "slug": "fresh-green-award-2023-ceremony",
+        "period": "2023-11-06",
+        "zh-CN": {
+            "period_label": "2023 年 11 月 6 日",
+            "topic": "新绿奖",
+            "title": "第二届新绿奖颁奖回顾",
+            "summary": "第二届新绿奖在线上举行颁奖仪式。五位获奖人的实践涵盖气候科普、青年公益、社区气候风险研究和生物多样性保护。",
+            "sections": [
+                {
+                    "heading": "颁奖仪式与出席嘉宾",
+                    "paragraphs": [
+                        "第二届新绿奖线上颁奖仪式于 2023 年 11 月 6 日 19:30 至 20:45（北京时间）举行。",
+                        "出席嘉宾包括安博中国首席咨询师、可持续发展咨询经理焦喜，哈尔滨工业大学（深圳）土木与环境工程学院博士后研究员周烺，上海财经大学职业规划教师庄美，湖南大学土木工程学院水工程与科学系副主任、副教授吴若希，以及上海师范大学环境与地理科学学院环境工程系书记、硕士生导师、上海市大学生生态环境联盟指导老师孙伟华。"
+                    ]
+                },
+                {
+                    "id": "zheyu-he",
+                    "heading": "贺哲雨",
+                    "paragraphs": [
+                        "贺哲雨当时在南京信息工程大学读本科。她于 2022 年发起「天缘气遇」科普团队，结合气象学专业所学，向公众普及气候变化知识。"
+                    ]
+                },
+                {
+                    "id": "wenyu-li",
+                    "heading": "李玟玉",
+                    "paragraphs": [
+                        "李玟玉本科毕业于佛山科学技术学院。她在大学期间曾任学校环保协会和绿冉社团负责人，参与校内外公益与社会实践。毕业后，她继续参与支持青年环保行动的工作。"
+                    ]
+                },
+                {
+                    "id": "anqi-zhu",
+                    "heading": "朱安淇",
+                    "paragraphs": [
+                        "朱安淇当时是中国人民大学在读研究生。她担任中山大学环境协会人文部部长期间发起环协读书会等活动，后来参与珠三角城市社区气候风险评估调研。"
+                    ]
+                },
+                {
+                    "id": "jiejing-zhang",
+                    "heading": "张洁净",
+                    "paragraphs": [
+                        "张洁净当时是浙江大学在读研究生。她在大学期间参与校内外志愿活动，曾任绿马甲秘书处负责人，并发起浙江大学学生江豚保护协会，参与生物多样性科普。"
+                    ]
+                },
+                {
+                    "id": "xinzhi-zhou",
+                    "heading": "周新智",
+                    "paragraphs": [
+                        "周新智当时是华东政法大学在读研究生，曾任复旦大学本草心协会副社长和绿色营上海小组总筹。他关注环境与社会议题，也带动身边的人参与讨论和行动。"
+                    ]
+                },
+                {
+                    "heading": "指导老师寄语",
+                    "paragraphs": [
+                        "周烺在总结中谈到，这届获奖人的活动范围从上海延伸到长三角和珠三角，专业背景也扩展到气象、农学和政治学。获奖人的实践涵盖生态文明、动物保护、气候变化，既有自然教育和社会实践，也有新媒体传播。",
+                        "吴若希建议从具体的小问题切入气候变化这样的大议题，并鼓励同学们继续深造。仪式在与会者的合影中结束。",
+                        "绿色种子计划由海内外青年环境专业工作者运作，为致力于改善中国环境的个人、团队和机构提供教育资源与专业支持。"
+                    ]
+                }
+            ]
+        },
+        "en": {
+            "period_label": "November 6, 2023",
+            "topic": "Fresh Green Award",
+            "title": "A look back at the second Fresh Green Award ceremony",
+            "summary": "Five recipients were honored during the online ceremony for the second Fresh Green Award. Their work spans climate communication, youth volunteering, community climate risk, and biodiversity conservation.",
+            "sections": [
+                {
+                    "heading": "The ceremony and guests",
+                    "paragraphs": [
+                        "The online ceremony took place on November 6, 2023, from 7:30 to 8:45 p.m. Beijing time.",
+                        "Xi Jiao, a chief consultant and sustainability consulting manager at Anbo China, attended alongside Lang Zhou, a postdoctoral researcher in civil and environmental engineering at Harbin Institute of Technology, Shenzhen, and Mei Zhuang, a career planning instructor at Shanghai University of Finance and Economics. They were joined by Ruoxi Wu, an associate professor and deputy head of Hunan University’s Department of Water Engineering and Science, and Weihua Sun, a graduate supervisor in environmental engineering at Shanghai Normal University and adviser to the Shanghai University Student Ecological Environment Alliance."
+                    ]
+                },
+                {
+                    "id": "zheyu-he",
+                    "heading": "Zheyu He",
+                    "paragraphs": [
+                        "Zheyu He was an undergraduate at Nanjing University of Information Science and Technology. In 2022 she founded Tianyuan Qiyu, a science outreach team that draws on her atmospheric science training to explain climate change to the public."
+                    ]
+                },
+                {
+                    "id": "wenyu-li",
+                    "heading": "Wenyu Li",
+                    "paragraphs": [
+                        "Wenyu Li graduated from Foshan University, where she led the university’s environmental association and the Lüran student group. She volunteered on and off campus and continued supporting youth environmental action after graduation."
+                    ]
+                },
+                {
+                    "id": "anqi-zhu",
+                    "heading": "Anqi Zhu",
+                    "paragraphs": [
+                        "Anqi Zhu was a graduate student at Renmin University of China. As head of the humanities division of Sun Yat-sen University’s environmental association, she started a reading group. She later took part in research assessing climate risks in urban communities in the Pearl River Delta."
+                    ]
+                },
+                {
+                    "id": "jiejing-zhang",
+                    "heading": "Jiejing Zhang",
+                    "paragraphs": [
+                        "Jiejing Zhang was a graduate student at Zhejiang University. She volunteered on and off campus, led the Green Vest secretariat, and founded the university’s student society for finless porpoise conservation. She also took part in biodiversity outreach."
+                    ]
+                },
+                {
+                    "id": "xinzhi-zhou",
+                    "heading": "Xinzhi Zhou",
+                    "paragraphs": [
+                        "Xinzhi Zhou was a graduate student at East China University of Political Science and Law. He had served as vice president of Fudan University’s Bencaoxin Association and as lead coordinator of the Shanghai Green Camp group. He explored environmental and social issues and encouraged people around him to get involved."
+                    ]
+                },
+                {
+                    "heading": "Closing remarks",
+                    "paragraphs": [
+                        "Lang Zhou observed that the recipients’ work reached beyond Shanghai to the Yangtze and Pearl River deltas. Their academic backgrounds included meteorology, agronomy, and political science. Their projects addressed ecological civilization, animal protection, and climate change through approaches including nature education, fieldwork, and digital media.",
+                        "Ruoxi Wu encouraged the recipients to approach a broad issue like climate change through specific questions and to continue their studies. The ceremony ended with a group photo.",
+                        "The Green Seeds Project is a nonprofit education initiative run by young environmental professionals in China and abroad. It provides educational resources and professional support to people, teams, and organizations working to improve China’s environment."
+                    ]
+                }
+            ]
+        },
+        "cover": {
+            "file": "recipients.webp",
+            "width": 1500,
+            "height": 900,
+            "zh-CN": {
+                "alt": "获奖人肖像，依次为贺哲雨、李玟玉、朱安淇、张洁净、周新智。",
+                "caption": "从左至右依次为贺哲雨、李玟玉、朱安淇、张洁净、周新智。"
+            },
+            "en": {
+                "alt": "Portraits of award recipients Zheyu He, Wenyu Li, Anqi Zhu, Jiejing Zhang, and Xinzhi Zhou.",
+                "caption": "From left to right, Zheyu He, Wenyu Li, Anqi Zhu, Jiejing Zhang, and Xinzhi Zhou."
+            }
+        },
+        "section_photos": {
+            "zheyu-he": [
+                {
+                    "file": "zheyu-he.webp",
+                    "width": 882,
+                    "height": 975,
+                    "zh-CN": {
+                        "alt": "贺哲雨坐在亮绿色的水母展缸前。",
+                        "caption": "贺哲雨"
+                    },
+                    "en": {
+                        "alt": "Zheyu He sits in front of a bright green jellyfish display.",
+                        "caption": "Zheyu He"
+                    }
+                }
+            ],
+            "wenyu-li": [
+                {
+                    "file": "wenyu-li.webp",
+                    "width": 990,
+                    "height": 1080,
+                    "zh-CN": {
+                        "alt": "李玟玉穿着红色马甲站在湖边，远处可见一座塔。",
+                        "caption": "李玟玉"
+                    },
+                    "en": {
+                        "alt": "Wenyu Li wears a red vest by a lake with a pagoda in the distance.",
+                        "caption": "Wenyu Li"
+                    }
+                }
+            ],
+            "anqi-zhu": [
+                {
+                    "file": "anqi-zhu.webp",
+                    "width": 720,
+                    "height": 1080,
+                    "zh-CN": {
+                        "alt": "朱安淇戴着针织帽和眼镜，笑对镜头。",
+                        "caption": "朱安淇"
+                    },
+                    "en": {
+                        "alt": "Anqi Zhu smiles at the camera in a knit hat and glasses.",
+                        "caption": "Anqi Zhu"
+                    }
+                }
+            ],
+            "jiejing-zhang": [
+                {
+                    "file": "jiejing-zhang.webp",
+                    "width": 1080,
+                    "height": 877,
+                    "zh-CN": {
+                        "alt": "张洁净手捧深色茶碗，举起手比出胜利手势。",
+                        "caption": "张洁净"
+                    },
+                    "en": {
+                        "alt": "Jiejing Zhang holds a dark tea bowl and makes a peace sign.",
+                        "caption": "Jiejing Zhang"
+                    }
+                }
+            ],
+            "xinzhi-zhou": [
+                {
+                    "file": "xinzhi-zhou.webp",
+                    "width": 1080,
+                    "height": 946,
+                    "zh-CN": {
+                        "alt": "周新智蹲在菜园的生菜旁。",
+                        "caption": "周新智"
+                    },
+                    "en": {
+                        "alt": "Xinzhi Zhou crouches beside lettuce in a vegetable garden.",
+                        "caption": "Xinzhi Zhou"
+                    }
                 }
             ]
         }
